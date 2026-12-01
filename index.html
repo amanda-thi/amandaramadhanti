@@ -304,7 +304,7 @@
       }
       .dlg-head {
         flex: none;
-        padding: 30px 84px 6px 32px;
+        padding: 32px 84px 6px 32px;
       }
       .dlg-body {
         flex: 1;
@@ -348,9 +348,7 @@
         font-weight: 500;
         line-height: 1.2;
       }
-      .dlg-sub {
-        margin-top: 0;
-        font-size: 0.95rem;
+        font-size: 0.75rem;
         line-height: 1.6;
         color: var(--dim);
         max-width: 34ch;
@@ -508,8 +506,7 @@
       .card {
         background: var(--card);
         border-radius: var(--r);
-        padding: var(--pad);
-        min-width: 0;
+        box-shadow: 0 12px 24px -8px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.08);
         min-height: 0;
         opacity: 0;
         transform: translateY(16px) scale(0.95);
@@ -640,10 +637,7 @@
         padding: 0 max(10px, 1.1cqw) max(12px, 1.3cqw);
       }
       .work-body figure {
-        margin: 0;
         border-radius: 2cqw;
-        overflow: hidden;
-        background: var(--ph);
       }
       .work-body figure {
         aspect-ratio: 2 / 1;
@@ -1286,7 +1280,7 @@
         <section class="bento" id="bento" aria-label="About Amanda Ramadhanti">
           <div class="grid">
             <section class="card project" style="--i: 0">
-              <h2>.projects</h2>
+              <h2>Projects</h2>
               <div class="works">
                 <article class="work">
                   <h3>
@@ -1712,12 +1706,94 @@
                     </div>
                   </div>
                 </article>
+                <article class="work">
+                  <h3>
+                    <button
+                      class="work-head"
+                      type="button"
+                      id="wh5"
+                      aria-expanded="false"
+                      aria-controls="wp5"
+                    >
+                      <span class="wt"
+                        ><b>Company Profile PT Green Eco</b
+                        ><small>Web Developer</small></span
+                      ><svg
+                        class="chev"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="#fff"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="m6 9 6 6 6-6" />
+                      </svg>
+                    </button>
+                  </h3>
+                  <div
+                    class="work-panel"
+                    id="wp5"
+                    role="region"
+                    aria-labelledby="wh5"
+                  >
+                    <div class="work-inner">
+                      <div class="work-body">
+                        <figure>
+                          <img
+                            src="img/get.png"
+                            alt="Preview of the PT Green Eco company profile"
+                            onerror="this.style.display = 'none'"
+                          />
+                        </figure>
+                        <p>
+                          Developed a company profile website for PT Green Eco,
+                          showcasing services, portfolio, and company information
+                          with a clean and responsive design.
+                        </p>
+                        <ul class="tags">
+                          <li class="tag">HTML</li>
+                          <li class="tag">CSS</li>
+                          <li class="tag">Supabase</li>
+                          <li class="tag">Cloudflare</li>
+                        </ul>
+                        <div class="proj-links">
+                          <a
+                            class="plink live"
+                            href="https://greenecoteknologi.com"
+                            target="_blank"
+                            rel="noopener"
+                            aria-label="Live preview of PT Green Eco company profile"
+                          >
+                            <svg
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="1.8"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                              aria-hidden="true"
+                            >
+                              <path
+                                d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                              />
+                              <path d="M15 3h6v6" />
+                              <path d="M10 14 21 3" />
+                            </svg>
+                            <span>Live</span>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </article>
               </div>
             </section>
 
             <section class="card skills" style="--i: 1">
               <div class="sk-head">
-                <h2>.skills</h2>
+                <h2>Skills</h2>
               </div>
               <ul class="sk-list">
                 <li class="skill">
@@ -1814,7 +1890,7 @@
             </section>
 
             <section class="card tools" style="--i: 3">
-              <h2>.stack</h2>
+              <h2>Stack</h2>
               <ul class="chips">
                 <li>
                   <button class="chip" type="button" aria-pressed="false">
@@ -1865,6 +1941,7 @@
                   <button class="chip" type="button" aria-pressed="false">
                     <i>+</i>Git
                   </button>
+                </li>
                 <li>
                   <button class="chip" type="button" aria-pressed="false">
                     <i>+</i>API
@@ -1874,6 +1951,7 @@
                   <button class="chip" type="button" aria-pressed="false">
                     <i>+</i>Communication
                   </button>
+                </li>
               </ul>
             </section>
 
@@ -2024,23 +2102,7 @@
 
     <dialog class="dlg" id="contact" aria-labelledby="contact-title">
       <div class="dlg-card">
-        <button
-          class="dlg-close"
-          id="contact-close"
-          type="button"
-          aria-label="Close contact form"
-        >
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="#fff"
-            stroke-width="1.8"
-            stroke-linecap="round"
-          >
-            <path d="M12 3v18M3 12h18" />
-          </svg>
-        </button>
-        <div class="dlg-head"><h2 id="contact-title">.contact me</h2></div>
+        <div class="dlg-head"><h2 id="contact-title">Contact Me</h2></div>
         <div class="dlg-body">
           <p class="dlg-sub">
             Have a project, internship or collaboration in mind? Send me a
@@ -2231,9 +2293,6 @@
         statusEl.textContent = "";
         dlg.showModal();
       });
-      document
-        .getElementById("contact-close")
-        .addEventListener("click", () => dlg.close());
       dlg.addEventListener("click", (e) => {
         if (e.target === dlg) dlg.close();
       });
