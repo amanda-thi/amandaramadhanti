@@ -564,6 +564,18 @@
         scrollbar-width: thin;
         scrollbar-color: #6a6878 transparent;
       }
+      .work-cat {
+        font-size: max(10px, 1cqw);
+        font-weight: 600;
+        color: var(--accent-soft);
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        padding: 0.4cqw 0.6cqw 0.1cqw;
+        flex: none;
+      }
+      .work-cat:not(:first-child) {
+        margin-top: 0.5cqw;
+      }
       .works::-webkit-scrollbar {
         width: 8px;
       }
@@ -875,20 +887,20 @@
         display: flex;
         flex-wrap: wrap;
         justify-content: center;
-        gap: 0.5cqw;
+        gap: 0.4cqw;
         align-content: center;
         flex: 1;
       }
       .chip {
         display: inline-flex;
         align-items: center;
-        gap: 0.45em;
+        gap: 0.4em;
         background: var(--card-deep);
         color: var(--ink);
         font-size: var(--fs-small);
         font-weight: 400;
         white-space: nowrap;
-        padding: 0.55em 1em;
+        padding: 0.45em 0.75em;
         border-radius: 999px;
         transition:
           background 0.2s ease,
@@ -1048,6 +1060,10 @@
         }
         .works {
           gap: 8px;
+        }
+        .work-cat {
+          font-size: 0.72rem;
+          padding: 4px 6px 2px;
         }
         .work {
           border-radius: 22px;
@@ -1282,6 +1298,7 @@
             <section class="card project" style="--i: 0">
               <h2>Projects</h2>
               <div class="works">
+                <p class="work-cat">AI Automation</p>
                 <article class="work">
                   <h3>
                     <button
@@ -1292,8 +1309,8 @@
                       aria-controls="wp1"
                     >
                       <span class="wt"
-                        ><b>Reach-a Your AI Learning Assistant</b>
-                        <small>AI Software Engineer</small></span
+                        ><b>AI Lead Qualification & Follow-up</b>
+                        <small>AI Automation</small></span
                       ><svg
                         class="chev"
                         viewBox="0 0 24 24"
@@ -1308,12 +1325,72 @@
                       </svg>
                     </button>
                   </h3>
-                  <div
-                    class="work-panel"
-                    id="wp1"
-                    role="region"
-                    aria-labelledby="wh1"
-                  >
+                  <div class="work-panel" id="wp1" role="region" aria-labelledby="wh1">
+                    <div class="work-inner">
+                      <div class="work-body">
+                        <figure>
+                          <img
+                            src="img/ai-automation.png"
+                            alt="Preview of the AI Lead Qualification & Follow-up automation"
+                            onerror="this.style.display = 'none'"
+                          />
+                        </figure>
+                        <p>
+                          Automated lead qualification workflow that captures
+                          incoming inquiries, uses an LLM to classify intent and
+                          priority, then routes qualified leads and sends
+                          personalized follow-ups automatically.
+                        </p>
+                        <ul class="tags">
+                          <li class="tag">n8n</li>
+                          <li class="tag">OpenAI API</li>
+                          <li class="tag">Webhooks</li>
+                          <li class="tag">CRM</li>
+                          <li class="tag">Automation</li>
+                        </ul>
+                        <div class="proj-links">
+                          <a class="plink live" href="#" target="_blank" rel="noopener" aria-label="Live preview of AI Lead Qualification & Follow-up">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                              <path d="M15 3h6v6" />
+                              <path d="M10 14 21 3" />
+                            </svg>
+                            <span>Live</span>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <p class="work-cat">Web &amp; App Development</p>
+                <article class="work">
+                  <h3>
+                    <button
+                      class="work-head"
+                      type="button"
+                      id="wh2"
+                      aria-expanded="false"
+                      aria-controls="wp2"
+                    >
+                      <span class="wt"
+                        ><b>Reach-a Your AI Learning Assistant</b>
+                        <small>Web & AI Development</small></span
+                      ><svg
+                        class="chev"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="#fff"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="m6 9 6 6 6-6" />
+                      </svg>
+                    </button>
+                  </h3>
+                  <div class="work-panel" id="wp2" role="region" aria-labelledby="wh2">
                     <div class="work-inner">
                       <div class="work-body">
                         <figure>
@@ -1337,45 +1414,17 @@
                           <li class="tag">Groq LLM API</li>
                         </ul>
                         <div class="proj-links">
-                          <a
-                            class="plink live"
-                            href="https://reach-a.vercel.app"
-                            target="_blank"
-                            rel="noopener"
-                            aria-label="Live preview of Reach-a Your AI Learning Assistant"
-                          >
-                            <svg
-                              viewBox="0 0 24 24"
-                              fill="none"
-                              stroke="currentColor"
-                              stroke-width="1.8"
-                              stroke-linecap="round"
-                              stroke-linejoin="round"
-                              aria-hidden="true"
-                            >
-                              <path
-                                d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
-                              />
+                          <a class="plink live" href="https://reach-a.vercel.app" target="_blank" rel="noopener" aria-label="Live preview of Reach-a Your AI Learning Assistant">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                               <path d="M15 3h6v6" />
                               <path d="M10 14 21 3" />
                             </svg>
                             <span>Live</span>
                           </a>
-                          <a
-                            class="plink"
-                            href="#"
-                            target="_blank"
-                            rel="noopener"
-                            aria-label="GitHub repository of Reach-a Your AI Learning Assistant"
-                          >
-                            <svg
-                              viewBox="0 0 24 24"
-                              fill="currentColor"
-                              aria-hidden="true"
-                            >
-                              <path
-                                d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
-                              />
+                          <a class="plink" href="#" target="_blank" rel="noopener" aria-label="GitHub repository of Reach-a Your AI Learning Assistant">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                              <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
                             </svg>
                             <span>GitHub</span>
                           </a>
@@ -1389,16 +1438,13 @@
                     <button
                       class="work-head"
                       type="button"
-                      id="wh2"
+                      id="wh3"
                       aria-expanded="false"
-                      aria-controls="wp2"
+                      aria-controls="wp3"
                     >
                       <span class="wt"
-                        ><b>Credit Risk Modeling & Load Default Prediction</b
-                        ><small
-                          >Data Scientist | Analytics
-                          Data</small
-                        ></span
+                        ><b>Company Profile PT Green Eco</b
+                        ><small>Web Developer</small></span
                       ><svg
                         class="chev"
                         viewBox="0 0 24 24"
@@ -1413,12 +1459,70 @@
                       </svg>
                     </button>
                   </h3>
-                  <div
-                    class="work-panel"
-                    id="wp2"
-                    role="region"
-                    aria-labelledby="wh2"
-                  >
+                  <div class="work-panel" id="wp3" role="region" aria-labelledby="wh3">
+                    <div class="work-inner">
+                      <div class="work-body">
+                        <figure>
+                          <img
+                            src="img/get.png"
+                            alt="Preview of the PT Green Eco company profile"
+                            onerror="this.style.display = 'none'"
+                          />
+                        </figure>
+                        <p>
+                          Developed a company profile website for PT Green Eco,
+                          showcasing services, portfolio, and company information
+                          with a clean and responsive design.
+                        </p>
+                        <ul class="tags">
+                          <li class="tag">HTML</li>
+                          <li class="tag">CSS</li>
+                          <li class="tag">Supabase</li>
+                          <li class="tag">Cloudflare</li>
+                        </ul>
+                        <div class="proj-links">
+                          <a class="plink live" href="https://greenecoteknologi.com" target="_blank" rel="noopener" aria-label="Live preview of PT Green Eco company profile">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                              <path d="M15 3h6v6" />
+                              <path d="M10 14 21 3" />
+                            </svg>
+                            <span>Live</span>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <p class="work-cat">Data Analytics &amp; Science</p>
+                <article class="work">
+                  <h3>
+                    <button
+                      class="work-head"
+                      type="button"
+                      id="wh4"
+                      aria-expanded="false"
+                      aria-controls="wp4"
+                    >
+                      <span class="wt"
+                        ><b>Credit Risk Modeling & Loan Default Prediction</b
+                        ><small>Data Scientist | Analytics Data</small></span
+                      ><svg
+                        class="chev"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="#fff"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="m6 9 6 6 6-6" />
+                      </svg>
+                    </button>
+                  </h3>
+                  <div class="work-panel" id="wp4" role="region" aria-labelledby="wh4">
                     <div class="work-inner">
                       <div class="work-body">
                         <figure>
@@ -1442,45 +1546,17 @@
                           <li class="tag">SHAP</li>
                         </ul>
                         <div class="proj-links">
-                          <a
-                            class="plink live"
-                            href="https://creditriskmodelling-a82zl823akpvavbaae2cmx.streamlit.app/"
-                            target="_blank"
-                            rel="noopener"
-                            aria-label="Live preview of Credit Risk Modeling & Loan Default Prediction"
-                          >
-                            <svg
-                              viewBox="0 0 24 24"
-                              fill="none"
-                              stroke="currentColor"
-                              stroke-width="1.8"
-                              stroke-linecap="round"
-                              stroke-linejoin="round"
-                              aria-hidden="true"
-                            >
-                              <path
-                                d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
-                              />
+                          <a class="plink live" href="https://creditriskmodelling-a82zl823akpvavbaae2cmx.streamlit.app/" target="_blank" rel="noopener" aria-label="Live preview of Credit Risk Modeling & Loan Default Prediction">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                               <path d="M15 3h6v6" />
                               <path d="M10 14 21 3" />
                             </svg>
                             <span>Live</span>
                           </a>
-                          <a
-                            class="plink"
-                            href="https://github.com/amanda-thi/credit_risk_modelling"
-                            target="_blank"
-                            rel="noopener"
-                            aria-label="GitHub repository of Credit Risk Modeling & Loan Default Prediction"
-                          >
-                            <svg
-                              viewBox="0 0 24 24"
-                              fill="currentColor"
-                              aria-hidden="true"
-                            >
-                              <path
-                                d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
-                              />
+                          <a class="plink" href="https://github.com/amanda-thi/credit_risk_modelling" target="_blank" rel="noopener" aria-label="GitHub repository of Credit Risk Modeling & Loan Default Prediction">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                              <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
                             </svg>
                             <span>GitHub</span>
                           </a>
@@ -1494,9 +1570,9 @@
                     <button
                       class="work-head"
                       type="button"
-                      id="wh3"
+                      id="wh5"
                       aria-expanded="false"
-                      aria-controls="wp3"
+                      aria-controls="wp5"
                     >
                       <span class="wt"
                         ><b>Bank Churn Customer</b
@@ -1515,12 +1591,7 @@
                       </svg>
                     </button>
                   </h3>
-                  <div
-                    class="work-panel"
-                    id="wp3"
-                    role="region"
-                    aria-labelledby="wh3"
-                  >
+                  <div class="work-panel" id="wp5" role="region" aria-labelledby="wh5">
                     <div class="work-inner">
                       <div class="work-body">
                         <figure>
@@ -1545,45 +1616,17 @@
                           <li class="tag">EDA</li>
                         </ul>
                         <div class="proj-links">
-                          <a
-                            class="plink live"
-                            href="#"
-                            target="_blank"
-                            rel="noopener"
-                            aria-label="Live preview of Bank Churn Customer"
-                          >
-                            <svg
-                              viewBox="0 0 24 24"
-                              fill="none"
-                              stroke="currentColor"
-                              stroke-width="1.8"
-                              stroke-linecap="round"
-                              stroke-linejoin="round"
-                              aria-hidden="true"
-                            >
-                              <path
-                                d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
-                              />
+                          <a class="plink live" href="#" target="_blank" rel="noopener" aria-label="Live preview of Bank Churn Customer">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                               <path d="M15 3h6v6" />
                               <path d="M10 14 21 3" />
                             </svg>
                             <span>Live</span>
                           </a>
-                          <a
-                            class="plink"
-                            href="#"
-                            target="_blank"
-                            rel="noopener"
-                            aria-label="GitHub repository of Bank Churn Customer"
-                          >
-                            <svg
-                              viewBox="0 0 24 24"
-                              fill="currentColor"
-                              aria-hidden="true"
-                            >
-                              <path
-                                d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
-                              />
+                          <a class="plink" href="#" target="_blank" rel="noopener" aria-label="GitHub repository of Bank Churn Customer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                              <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
                             </svg>
                             <span>GitHub</span>
                           </a>
@@ -1597,9 +1640,9 @@
                     <button
                       class="work-head"
                       type="button"
-                      id="wh4"
+                      id="wh6"
                       aria-expanded="false"
-                      aria-controls="wp4"
+                      aria-controls="wp6"
                     >
                       <span class="wt"
                         ><b>Exam Monitoring System</b
@@ -1618,12 +1661,7 @@
                       </svg>
                     </button>
                   </h3>
-                  <div
-                    class="work-panel"
-                    id="wp4"
-                    role="region"
-                    aria-labelledby="wh4"
-                  >
+                  <div class="work-panel" id="wp6" role="region" aria-labelledby="wh6">
                     <div class="work-inner">
                       <div class="work-body">
                         <figure>
@@ -1646,53 +1684,17 @@
                           <li class="tag">YOLO</li>
                         </ul>
                         <div class="proj-links" style="flex-wrap: nowrap">
-                          <a
-                            class="plink live"
-                            href="https://huggingface.co/spaces/athyysv/sistem_pengawas_ujian"
-                            target="_blank"
-                            rel="noopener"
-                            aria-label="Live preview of Exam Monitoring System"
-                          >
-                            <svg
-                              viewBox="0 0 24 24"
-                              fill="none"
-                              stroke="currentColor"
-                              stroke-width="1.8"
-                              stroke-linecap="round"
-                              stroke-linejoin="round"
-                              aria-hidden="true"
-                            >
-                              <path
-                                d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
-                              />
+                          <a class="plink live" href="https://huggingface.co/spaces/athyysv/sistem_pengawas_ujian" target="_blank" rel="noopener" aria-label="Live preview of Exam Monitoring System">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                               <path d="M15 3h6v6" />
                               <path d="M10 14 21 3" />
                             </svg>
                             <span>Live</span>
                           </a>
-                          <a
-                            class="plink"
-                            href="https://huggingface.co/spaces/athyysv/sistem_pengawas_ujian/tree/main"
-                            target="_blank"
-                            rel="noopener"
-                            aria-label="Hugging Face model of Exam Monitoring System"
-                          >
-                            <svg
-                              viewBox="0 0 24 24"
-                              fill="none"
-                              stroke="currentColor"
-                              stroke-width="1.8"
-                              stroke-linecap="round"
-                              stroke-linejoin="round"
-                              aria-hidden="true"
-                            >
-                              <rect
-                                x="3"
-                                y="7"
-                                width="18"
-                                height="12"
-                                rx="3"
-                              />
+                          <a class="plink" href="https://huggingface.co/spaces/athyysv/sistem_pengawas_ujian/tree/main" target="_blank" rel="noopener" aria-label="Hugging Face model of Exam Monitoring System">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <rect x="3" y="7" width="18" height="12" rx="3" />
                               <path d="M9 12h.01" />
                               <path d="M15 12h.01" />
                               <path d="M8 15.5h8" />
@@ -1700,88 +1702,6 @@
                               <circle cx="12" cy="3.4" r="1.4" />
                             </svg>
                             <span>Hugging Face</span>
-                          </a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </article>
-                <article class="work">
-                  <h3>
-                    <button
-                      class="work-head"
-                      type="button"
-                      id="wh5"
-                      aria-expanded="false"
-                      aria-controls="wp5"
-                    >
-                      <span class="wt"
-                        ><b>Company Profile PT Green Eco</b
-                        ><small>Web Developer</small></span
-                      ><svg
-                        class="chev"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="#fff"
-                        stroke-width="1.8"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                      >
-                        <path d="m6 9 6 6 6-6" />
-                      </svg>
-                    </button>
-                  </h3>
-                  <div
-                    class="work-panel"
-                    id="wp5"
-                    role="region"
-                    aria-labelledby="wh5"
-                  >
-                    <div class="work-inner">
-                      <div class="work-body">
-                        <figure>
-                          <img
-                            src="img/get.png"
-                            alt="Preview of the PT Green Eco company profile"
-                            onerror="this.style.display = 'none'"
-                          />
-                        </figure>
-                        <p>
-                          Developed a company profile website for PT Green Eco,
-                          showcasing services, portfolio, and company information
-                          with a clean and responsive design.
-                        </p>
-                        <ul class="tags">
-                          <li class="tag">HTML</li>
-                          <li class="tag">CSS</li>
-                          <li class="tag">Supabase</li>
-                          <li class="tag">Cloudflare</li>
-                        </ul>
-                        <div class="proj-links">
-                          <a
-                            class="plink live"
-                            href="https://greenecoteknologi.com"
-                            target="_blank"
-                            rel="noopener"
-                            aria-label="Live preview of PT Green Eco company profile"
-                          >
-                            <svg
-                              viewBox="0 0 24 24"
-                              fill="none"
-                              stroke="currentColor"
-                              stroke-width="1.8"
-                              stroke-linecap="round"
-                              stroke-linejoin="round"
-                              aria-hidden="true"
-                            >
-                              <path
-                                d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
-                              />
-                              <path d="M15 3h6v6" />
-                              <path d="M10 14 21 3" />
-                            </svg>
-                            <span>Live</span>
                           </a>
                         </div>
                       </div>
@@ -1797,8 +1717,8 @@
               </div>
               <ul class="sk-list">
                 <li class="skill">
-                  <span class="sk-top"><em>01</em><b>Data Analytics</b></span
-                  ><span class="sk-bar" role="img" aria-label="Level 3 of 5"
+                  <span class="sk-top"><em>01</em><b>AI Automation</b></span
+                  ><span class="sk-bar" role="img" aria-label="Level 5 of 5"
                     ><i class="on" style="--k: 0"></i
                     ><i class="on" style="--k: 1"></i
                     ><i class="on" style="--k: 2"></i
@@ -1807,43 +1727,42 @@
                   ></span>
                 </li>
                 <li class="skill">
-                  <span class="sk-top"><em>02</em><b>Data Science</b></span
-                  ><span class="sk-bar" role="img" aria-label="Level 4 of 5"
-                    ><i class="on" style="--k: 0"></i
-                    ><i class="on" style="--k: 1"></i
-                    ><i class="on" style="--k: 2"></i
-                    ><i class="on" style="--k: 3"></i
-                    ><i class="" style="--k: 4"></i
-                  ></span>
-                </li>
-                <li class="skill">
-                  <span class="sk-top"><em>03</em><b>Data Engineering</b></span
-                  ><span class="sk-bar" role="img" aria-label="Level 4 of 5"
-                    ><i class="on" style="--k: 0"></i
-                    ><i class="on" style="--k: 1"></i
-                    ><i class="on" style="--k: 2"></i
-                    ><i class="on" style="--k: 3"></i
-                    ><i class="" style="--k: 4"></i
-                  ></span>
-                </li>
-                <li class="skill">
-                  <span class="sk-top"><em>04</em><b>Machine Learning</b></span
+                  <span class="sk-top"><em>02</em><b>Data Analytics</b></span
                   ><span class="sk-bar" role="img" aria-label="Level 5 of 5"
                     ><i class="on" style="--k: 0"></i
                     ><i class="on" style="--k: 1"></i
                     ><i class="on" style="--k: 2"></i
                     ><i class="on" style="--k: 3"></i
+                    ><i class="on" style="--k: 4"></i
+                  ></span>
+                </li>
+                <li class="skill">
+                  <span class="sk-top"><em>03</em><b>Web &amp; App Dev</b></span
+                  ><span class="sk-bar" role="img" aria-label="Level 4 of 5"
+                    ><i class="on" style="--k: 0"></i
+                    ><i class="on" style="--k: 1"></i
+                    ><i class="on" style="--k: 2"></i
+                    ><i class="on" style="--k: 3"></i
                     ><i class="" style="--k: 4"></i
                   ></span>
                 </li>
                 <li class="skill">
-                  <span class="sk-top"
-                    ><em>05</em><b>AI Development</b></span
-                  ><span class="sk-bar" role="img" aria-label="Level 3 of 5"
+                  <span class="sk-top"><em>04</em><b>AI Development</b></span
+                  ><span class="sk-bar" role="img" aria-label="Level 4 of 5"
                     ><i class="on" style="--k: 0"></i
                     ><i class="on" style="--k: 1"></i
                     ><i class="on" style="--k: 2"></i
-                    ><i class="" style="--k: 3"></i
+                    ><i class="on" style="--k: 3"></i
+                    ><i class="" style="--k: 4"></i
+                  ></span>
+                </li>
+                <li class="skill">
+                  <span class="sk-top"><em>05</em><b>Data Engineering</b></span
+                  ><span class="sk-bar" role="img" aria-label="Level 4 of 5"
+                    ><i class="on" style="--k: 0"></i
+                    ><i class="on" style="--k: 1"></i
+                    ><i class="on" style="--k: 2"></i
+                    ><i class="on" style="--k: 3"></i
                     ><i class="" style="--k: 4"></i
                   ></span>
                 </li>
@@ -1863,11 +1782,11 @@
             <section class="card intro" style="--i: 2">
               <p>
                 <span class="sr-only"
-                  >Hello World, I’m Amanda an Informatics student turning data
-                  into systems, insights, and intelligent solutions. I’m
-                  exploring Data Engineering, Data Analytics, Data Science, and
-                  AI Development, with a curiosity for building things that
-                  don’t just work, but actually solve problems.</span
+                  >Hello World, I’m Amanda, a Software Engineer focused on AI
+                  Automation, Web &amp; App Development, and Data Analytics
+                  &amp; Science. I build smart workflows, web apps, and desktop
+                  or cross-platform applications that save time and actually
+                  solve real problems.</span
                 >
                 <span id="typed" aria-hidden="true"></span>
               </p>
@@ -1899,12 +1818,12 @@
                 </li>
                 <li>
                   <button class="chip" type="button" aria-pressed="false">
-                    <i>+</i>PowerBI
+                    <i>+</i>n8n
                   </button>
                 </li>
                 <li>
                   <button class="chip" type="button" aria-pressed="false">
-                    <i>+</i>ETL
+                    <i>+</i>API
                   </button>
                 </li>
                 <li>
@@ -1914,27 +1833,7 @@
                 </li>
                 <li>
                   <button class="chip" type="button" aria-pressed="false">
-                    <i>+</i>Tableau
-                  </button>
-                </li>
-                <li>
-                  <button class="chip" type="button" aria-pressed="false">
-                    <i>+</i>Notion
-                  </button>
-                </li>
-                <li>
-                  <button class="chip" type="button" aria-pressed="false">
-                    <i>+</i>EXCEL
-                  </button>
-                </li>
-                <li>
-                  <button class="chip" type="button" aria-pressed="false">
-                    <i>+</i>Cloud
-                  </button>
-                </li>
-                <li>
-                  <button class="chip" type="button" aria-pressed="false">
-                    <i>+</i>EDA
+                    <i>+</i>HTML/CSS
                   </button>
                 </li>
                 <li>
@@ -1944,7 +1843,22 @@
                 </li>
                 <li>
                   <button class="chip" type="button" aria-pressed="false">
-                    <i>+</i>API
+                    <i>+</i>Cloud
+                  </button>
+                </li>
+                <li>
+                  <button class="chip" type="button" aria-pressed="false">
+                    <i>+</i>Power BI
+                  </button>
+                </li>
+                <li>
+                  <button class="chip" type="button" aria-pressed="false">
+                    <i>+</i>Automation
+                  </button>
+                </li>
+                <li>
+                  <button class="chip" type="button" aria-pressed="false">
+                    <i>+</i>Notion
                   </button>
                 </li>
                 <li>
@@ -2179,19 +2093,13 @@
       const segs = [
         ["Hello World, I’m ", 0],
         ["Amanda", 1],
-        [" an ", 0],
-        ["Informatics", 1],
-        [" student turning ", 0],
-        ["data into systems, insights, and intelligent solutions.", 1],
-        [" I’m exploring ", 0],
-        [
-          "Data Engineering, Data Analytics, Data Science, and AI Development",
-          1,
-        ],
-        [
-          " with a curiosity for building things that don’t just work, but actually solve problems.",
-          0,
-        ],
+        [", a ", 0],
+        ["Software Engineer", 1],
+        [" focused on ", 0],
+        ["AI Automation, Web & App Development, and Data Analytics & Science.", 1],
+        [" I build ", 0],
+        ["smart workflows, web apps, and desktop/cross-platform applications", 1],
+        [" that save time and actually solve real problems.", 0],
       ];
       const total = segs.reduce((n, s) => n + s[0].length, 0);
 
